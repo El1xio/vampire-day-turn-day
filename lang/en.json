@@ -1,0 +1,32 @@
+{
+  "VDTD": {
+    "Title": "Vampire : Day Turn Day",
+    "Settings": {
+      "Enabled": {
+        "Name": "Enable Noon Day Turn",
+        "Hint": "Shifts Calendaria's calendar day rollover to the chosen hour (12:00 by default) instead of midnight (00:00), keeping a full Vampire night on the same date."
+      },
+      "TurnHour": {
+        "Name": "Day Rollover Hour",
+        "Hint": "Hour at which the calendar date advances to the next day (12 = noon by default, 0 = standard midnight)."
+      },
+      "ShowHudIndicator": {
+        "Name": "Show Calendaria HUD Indicator",
+        "Hint": "Displays a small badge in the Calendaria HUD showing the day-turn hour. GMs can click it to toggle the mode on or off."
+      }
+    },
+    "HUD": {
+      "ActiveLabel": "{hour}h",
+      "InactiveLabel": "00h",
+      "TooltipActiveGM": "Vampire : Day Turn Day — Day turns at {hour}:00 (active). Click to revert to midnight.",
+      "TooltipInactiveGM": "Vampire : Day Turn Day — Standard midnight rollover at 00:00 (inactive). Click to switch to {hour}:00.",
+      "TooltipActivePlayer": "Vampire : Day Turn Day — The calendar day turns at {hour}:00.",
+      "TooltipInactivePlayer": "Vampire : Day Turn Day — Standard midnight rollover at 00:00."
+    },
+    "Notifications": {
+      "MissingCalendaria": "Vampire : Day Turn Day requires the Calendaria module to be active.",
+      "Enabled": "Vampire : Day Turn Day enabled — the day now turns at {hour}:00.",
+      "Disabled": "Vampire : Day Turn Day disabled — the day now turns at 00:00."
+    }
+  }
+}

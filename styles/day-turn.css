@@ -1,0 +1,39 @@
+.calendaria-widget-indicator.widget-vampire-day-turn-day {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.78em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid rgba(201, 42, 66, 0.45);
+  background: rgba(66, 12, 24, 0.55);
+  color: #f4d7dc;
+  transition: background-color 150ms ease, border-color 150ms ease, opacity 150ms ease;
+}
+
+.calendaria-widget-indicator.widget-vampire-day-turn-day.vdtd-active i {
+  color: #e0485e;
+}
+
+.calendaria-widget-indicator.widget-vampire-day-turn-day.vdtd-inactive {
+  border-color: rgba(150, 145, 160, 0.35);
+  background: rgba(30, 28, 36, 0.45);
+  color: rgba(220, 216, 226, 0.65);
+  opacity: 0.75;
+}
+
+.calendaria-widget-indicator.widget-vampire-day-turn-day.vdtd-readonly {
+  cursor: default;
+  pointer-events: auto;
+}
+
+.calendaria-widget-indicator.widget-vampire-day-turn-day:not(.vdtd-readonly):hover {
+  border-color: rgba(235, 76, 100, 0.8);
+  background: rgba(102, 18, 36, 0.75);
+}
+
+.calendaria-widget-indicator.widget-vampire-day-turn-day.vdtd-hidden {
+  display: none !important;
+}

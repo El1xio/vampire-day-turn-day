@@ -1,0 +1,32 @@
+{
+  "VDTD": {
+    "Title": "Vampire : Day Turn Day",
+    "Settings": {
+      "Enabled": {
+        "Name": "Activer le changement de jour à midi",
+        "Hint": "Décale la bascule de date dans Calendaria à l'heure choisie (12h00 par défaut) au lieu de minuit (00h00), pour qu'une nuit complète reste sur le même jour."
+      },
+      "TurnHour": {
+        "Name": "Heure de changement de journée",
+        "Hint": "Heure à laquelle la date du calendrier passe au jour suivant (12 = midi par défaut, 0 = minuit classique)."
+      },
+      "ShowHudIndicator": {
+        "Name": "Afficher l'indicateur dans le HUD Calendaria",
+        "Hint": "Affiche un petit badge dans le HUD Calendaria indiquant l'heure de bascule. Le MJ peut cliquer dessus pour activer ou désactiver rapidement le mode."
+      }
+    },
+    "HUD": {
+      "ActiveLabel": "{hour}h",
+      "InactiveLabel": "00h",
+      "TooltipActiveGM": "Vampire : Day Turn Day — Changement de jour à {hour}h00 (actif). Clic pour revenir à minuit.",
+      "TooltipInactiveGM": "Vampire : Day Turn Day — Changement de jour classique à 00h00 (désactivé). Clic pour basculer à {hour}h00.",
+      "TooltipActivePlayer": "Vampire : Day Turn Day — La journée change à {hour}h00.",
+      "TooltipInactivePlayer": "Vampire : Day Turn Day — Changement de jour classique à 00h00."
+    },
+    "Notifications": {
+      "MissingCalendaria": "Vampire : Day Turn Day nécessite le module Calendaria actif.",
+      "Enabled": "Vampire : Day Turn Day activé — la journée bascule désormais à {hour}h00.",
+      "Disabled": "Vampire : Day Turn Day désactivé — la journée bascule à nouveau à 00h00."
+    }
+  }
+}
